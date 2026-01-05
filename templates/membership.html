@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="container my-5">
+    <h2 class="text-center mb-4">Membership Plans</h2>
+
+    <div class="row justify-content-center">
+        <div class="col-md-4">
+            <div class="card text-center shadow">
+                <div class="card-header bg-secondary text-white">
+                    Basic
+                </div>
+                <div class="card-body">
+                    <h3>$20 / Month</h3>
+                    <p>Gym access</p>
+                    <p>Free equipment use</p>
+                    <a href="#" class="btn btn-dark">Choose Plan</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card text-center shadow border-warning">
+                <div class="card-header bg-warning text-dark fw-bold">
+                    Standard
+                </div>
+                <div class="card-body">
+                    <h3>$35 / Month</h3>
+                    <p>Gym + Cardio</p>
+                    <p>Trainer support</p>
+                    <a href="#" class="btn btn-warning">Choose Plan</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card text-center shadow">
+                <div class="card-header bg-dark text-white">
+                    Premium
+                </div>
+                <div class="card-body">
+                    <h3>$50 / Month</h3>
+                    <p>All access</p>
+                    <p>Personal trainer</p>
+                    <a href="#" class="btn btn-dark">Choose Plan</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
