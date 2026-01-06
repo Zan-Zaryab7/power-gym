@@ -48,11 +48,14 @@ gym_website/
 ### 1. Install Flask
 ```bash
 pip install flask
+```
 
 ### 2. Run the App
 ```bash
 python app.py
+```
 
 ### 3. Open in Browser
 ```bash
 http://127.0.0.1:5000/
+```
